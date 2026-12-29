@@ -28,13 +28,21 @@
 
 ## Игра без интернета
 
-В [релизе](https://github.com/mark222222220/pripyat/releases/latest) выберите **Pripyat-1.0.zip** и распакуйте архив целиком.
+Скачайте **[Pripyat-1.0.zip](https://github.com/mark222222220/pripyat/releases/download/v1.0.0/Pripyat-1.0.zip)** и распакуйте архив целиком. Для запуска достаточно этого архива.
 
 - Откройте **Припять.html**, чтобы играть без сервера.
 - На macOS для прогулки в Blender откройте **Прогулка в Blender.command**. В режиме редактора откройте **Припять.blend**, выберите текст «Прогулка.py» в Scripting и нажмите ▶. Проверено в Blender 5.3.1.
-- Для просмотра 23 снимков 4K и фильма доступна [галерея](https://mark222222220.github.io/pripyat/gallery/). Исходные материалы можно скачать в релизе по отдельности.
 
-[Подробная инструкция](ПРОЧТИ.md) · [Контрольные суммы файлов релиза](SHA256SUMS.txt)
+## Материалы версии 1.0
+
+| Что внутри | Посмотреть | Скачать |
+| --- | --- | --- |
+| Прогулка, сцена Blender и автономная игра | [Играть](https://mark222222220.github.io/pripyat/) | [ZIP · 412 МиБ](https://github.com/mark222222220/pripyat/releases/download/v1.0.0/Pripyat-1.0.zip) |
+| Фильм со звуком, 1 минута 43 секунды | [Смотреть](https://mark222222220.github.io/pripyat/gallery/film.mp4) | [MP4 в 4K · 984 МиБ](https://github.com/mark222222220/pripyat/releases/download/v1.0.0/Pripyat-4K.mp4) |
+| Сравнения и 23 снимка 4K | [Открыть галерею](https://mark222222220.github.io/pripyat/gallery/) | [PNG и альбом · 291 МиБ](https://github.com/mark222222220/pripyat/releases/download/v1.0.0/Pripyat-Gallery.zip) |
+| Четыре автомобиля и три автобуса в GLB | [Авторы моделей](АВТОРЫ.md) | [ZIP · 38 МиБ](https://github.com/mark222222220/pripyat/releases/download/v1.0.0/Pripyat-Vehicles.zip) |
+
+[Подробная инструкция](ПРОЧТИ.md) · [Страница релиза](https://github.com/mark222222220/pripyat/releases/tag/v1.0.0) · [Контрольные суммы](SHA256SUMS.txt)
 
 ## Веб-версия
 
