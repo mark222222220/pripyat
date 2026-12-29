@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#121917">
+<title>Припять · Центральная площадь</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mark222222220.github.io/pripyat/">
+<meta name="description" content="Пройдите от площади перед «Энергетиком» к колесу обозрения. Передвигайте шкалу времени и смотрите, как Припять менялась с апреля 1986 года до 2026 года.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Припять">
+<meta property="og:title" content="Припять · Центральная площадь, 1986–2026">
+<meta property="og:description" content="Интерактивная прогулка в 3D. Сорок лет в одном месте.">
+<meta property="og:url" content="https://mark222222220.github.io/pripyat/">
+<meta property="og:image" content="https://mark222222220.github.io/pripyat/square.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Люди на площади у дворца культуры «Энергетик» весной 1986 года. Кадр из игры">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="./square.jpg" as="image">
+<style>/*STYLE*/</style>
+</head>
+<body class="loading">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="ic-mark" viewBox="0 0 40 40"><g fill="none" stroke-width="1.55"><ellipse cx="20" cy="20" rx="18.5" ry="7.3" transform="rotate(9 20 20)"/><ellipse cx="20" cy="20" rx="18.5" ry="7.3" transform="rotate(69 20 20)"/><ellipse cx="20" cy="20" rx="18.5" ry="7.3" transform="rotate(129 20 20)"/></g><circle cx="20" cy="20" r="2.65" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="m6.5 9 5.5 5.6L17.5 9"/></symbol>
+ <symbol id="ic-audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4.1v14.2L7 15H3zM15.7 8.8a4.7 4.7 0 0 1 0 6.4m2.7-9.1a8.6 8.6 0 0 1 0 11.8"/></symbol>
+ <symbol id="ic-off" viewBox="0 0 24 24"><path d="M3 9h4l5-4.1v14.2L7 15H3zM16 10l5 5m0-5-5 5"/></symbol>
+ <symbol id="ic-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="ic-shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m0 6h-5v5M4 15h5v5"/></symbol>
+ <symbol id="ic-settings" viewBox="0 0 24 24"><path d="M3.25 7h3.7m4.6 0h9.2m-17.5 10h9.2m4.6 0h3.7"/><circle cx="9.25" cy="7" r="2.25"/><circle cx="14.75" cy="17" r="2.25"/></symbol>
+ <symbol id="ic-album" viewBox="0 0 24 24"><rect x="6" y="3.5" width="15" height="14" rx="1.8"/><path d="M3 7v11.4a2 2 0 0 0 2 2h12.2M6.5 15l3.7-4 3.1 3.2 3.6-4.7 3.6 4.3"/><circle cx="11" cy="8" r="1.1"/></symbol>
+ <symbol id="ic-camera" viewBox="0 0 24 24"><path d="M3.6 6.7h3.8l1.65-2.5h5.9l1.65 2.5h3.8c.85 0 1.6.76 1.6 1.61V18c0 .9-.75 1.6-1.6 1.6H3.6C2.75 19.6 2 18.9 2 18V8.31c0-.85.75-1.61 1.6-1.61Z"/><circle cx="12" cy="12.6" r="4.2"/></symbol>
+ <symbol id="ic-play" viewBox="0 0 24 24"><path d="M7.6 4.3a.82.82 0 0 0-1.2.77v13.86a.83.83 0 0 0 1.2.77l12.1-6.95a.85.85 0 0 0 0-1.5Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="ic-pause" viewBox="0 0 24 24"><path stroke-width="3.9" d="M8 5.8v12.4m8-12.4v12.4"/></symbol>
+ <symbol id="ic-replay" viewBox="0 0 24 24"><path d="M3.8 11a8.2 8.2 0 1 1 2.4 7M3.5 5.4v5.5h5.35"/></symbol>
+ <symbol id="ic-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="ic-check" viewBox="0 0 24 24"><path d="m4 12 5.5 5.5L20 7"/></symbol>
+ <symbol id="ic-pin" viewBox="0 0 24 24"><circle cx="12" cy="10" r="2.8"/><path d="M19.2 10c0 5-7.2 11.35-7.2 11.35S4.8 15 4.8 10A7.2 7.2 0 1 1 19.2 10Z"/></symbol>
+ <symbol id="ic-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="ic-back" viewBox="0 0 24 24"><path d="M20.5 12h-17m7-7-7 7 7 7"/></symbol>
+ <symbol id="ic-walk" viewBox="0 0 24 24"><path d="M16 21l-2-6-4-2 1-7 3.5 5 4.25 1M5 12l1-4 5-2m-6 15 5-8"/><circle cx="12.4" cy="3" r="1.7"/></symbol>
+ <symbol id="ic-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6.5v3"/></symbol>
+ <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2"/></symbol>
+ <symbol id="ic-diptych" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/></symbol>
+ <symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 11v5.7m0-9.3v.3"/></symbol>
+</defs>
+</svg>
+<canvas id="viewport" tabindex="0" role="application" aria-label="Интерактивная реконструкция Припяти"></canvas>
+<div id="cut"></div><div id="shutter"></div>
+<div id="loader"><div class="loading-wrap">
+ <svg class="logo"><use href="#ic-mark"/></svg><strong>ПРИПЯТЬ</strong>
+ <span class="dates">1986 — 2026</span>
+ <div class="meter"><i id="progress"></i></div>
+ <div class="loading-sub"><span id="phase">Центральная площадь</span><span id="percent">0%</span></div>
+ <div class="fallback"><a href="./" id="retry">Повторить</a><a href="./gallery/">Смотреть кадры</a></div>
+</div></div>
+<div id="hud">
+ <header>
+  <button class="wordmark" id="home" title="Вернуться к дворцу культуры" aria-label="Припять, центральная площадь"><svg class="logo"><use href="#ic-mark"/></svg><strong>ПРИПЯТЬ</strong></button>
+  <div class="sep"></div>
+  <div class="anchor">
+   <button id="location" aria-label="Выбрать ракурс" aria-expanded="false" aria-controls="cameras"><svg class="compact"><use href="#ic-pin"/></svg><span id="viewName">Центральная площадь</span><svg class="small"><use href="#ic-arrow"/></svg></button>
+   <div class="popup" id="cameras" hidden><p class="overline">Точки обзора</p><div id="cameraList"></div></div>
+  </div>
+  <div class="spacer"></div>
+  <nav>
+   <button id="album" title="Фотоальбом · G"><svg><use href="#ic-album"/></svg><span>Альбом</span><span id="score">0/6</span></button>
+   <div class="sep"></div>
+   <button class="icon" id="audio" aria-label="Выключить звук" title="Звук · M"><svg><use href="#ic-audio"/></svg></button>
+   <button class="icon" id="full" aria-label="На весь экран" title="На весь экран"><svg><use href="#ic-full"/></svg></button>
+   <button class="icon" id="settings" aria-label="Настройки и управление" title="Настройки и управление"><svg><use href="#ic-settings"/></svg></button>
+  </nav>
+ </header>
+ <div id="notice" role="status" aria-live="polite"></div>
+ <div id="crosshair"></div>
+ <footer>
+  <div id="heading">
+   <div id="readout"><div class="stamp"><h1 id="date">25 апреля 1986</h1><div id="digital">17:35</div></div>
+    <button id="story" aria-label="Открыть описание момента"><span id="legend">Жизнь на площади</span><svg><use href="#ic-info"/></svg></button>
+   </div>
+   <div class="spacer"></div>
+   <div id="hotkeys">
+    <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Ходить</span>
+    <span><svg><use href="#ic-mouse"/></svg>Обзор</span>
+   </div>
+   <button id="shoot" title="Сделать снимок · F   /   4K · Shift+F"><svg><use href="#ic-camera"/></svg><span>Снимок</span><kbd>F</kbd></button>
+  </div>
+  <div id="transport">
+   <button id="play" aria-label="Запустить хронологию" title="Запустить хронологию · Пробел"><svg><use href="#ic-play"/></svg></button>
+   <div id="strip">
+    <div id="ruler" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" aria-label="Хронология">
+     <div id="axis"><i id="elapsed"></i></div>
+     <div id="ticks"></div>
+     <span id="cursor"><i></i></span>
+     <div id="hint"></div>
+    </div>
+   </div>
+   <button id="rate" title="Скорость хронологии" aria-label="Изменить скорость">1×</button>
+  </div>
+ </footer>
+</div>
+<div id="thumb"><div></div></div>
+<div id="scrim" hidden></div>
+<dialog id="dialog" aria-labelledby="panelTitle">
+ <div class="bar"><button id="back" class="icon" title="Назад" aria-label="Назад" hidden><svg><use href="#ic-back"/></svg></button><h2 id="panelTitle"></h2><button class="icon" id="close" aria-label="Закрыть"><svg><use href="#ic-cross"/></svg></button></div>
+ <div id="contents"></div>
+</dialog>
+<template id="preferences">
+ <div class="group">
+  <label class="caption" id="graphic">Графика</label>
+  <div class="choose" id="modes" role="group" aria-labelledby="graphic"><button data-q="0">Экономная</button><button data-q="1">Высокая</button><button data-q="2">Ультра</button></div>
+  <label class="row">Яркость<input id="exposure" type="range" min="65" max="145" step="1"></label>
+  <label class="row">Чувствительность мыши<input id="sens" type="range" min="28" max="225" step="1"></label>
+  <label class="row">Громкость<input id="volume" type="range" min="0" max="100" step="1"></label>
+  <label class="row"><span>Ракурсы событий<small>Поворот к станции и автобусам</small></span><input id="cuts" type="checkbox"></label>
+  <label class="row"><span>Смягчить эффекты<small>Приглушить вспышку и убрать тряску</small></span><input id="quiet" type="checkbox"></label>
+ </div>
+ <div class="group navlinks"><button id="how">Управление</button><button id="about">О реконструкции</button></div>
+</template>
+<template id="instructions">
+ <div class="group guide">
+ <p>По площади можно гулять в любом году. Потяните шкалу времени или включите показ кнопкой <b>▶</b>. Чтобы увидеть, как меняется одно место, отключите ракурсы событий в настройках.</p>
+ <dl>
+ <dt>Ходить</dt><dd>W A S D</dd>
+ <dt>Ускориться</dt><dd>Shift</dd>
+ <dt>Осмотреться</dt><dd>Тянуть мышью</dd>
+ <dt>Захват мыши</dt><dd>Двойной щелчок</dd>
+ <dt>Приблизить</dt><dd>Колесо мыши</dd>
+ <dt>Сменить ракурс</dt><dd>1–9</dd>
+ <dt>Соседняя отметка</dt><dd>[ &nbsp; ]</dd>
+ <dt>Задать год</dt><dd>← → на шкале</dd>
+ <dt>Пуск и пауза</dt><dd>Пробел</dd>
+ <dt>Сделать снимок</dt><dd>F</dd>
+ <dt>Снимок в 4K</dt><dd>Shift + F</dd>
+ <dt>Альбом</dt><dd>G</dd>
+ <dt>Скрыть интерфейс</dt><dd>H</dd>
+ <dt>Звук</dt><dd>M</dd>
+ <dt>Выйти из режима</dt><dd>Esc</dd>
+ </dl>
+ <p>На сенсорном экране ведите пальцем слева для движения и справа для поворота. Двумя пальцами можно приблизить изображение.</p>
+ </div>
+</template>
+<template id="credits">
+ <div class="group guide">
+ <p>Интерактивная реконструкция центральной площади Припяти с 25 апреля 1986 года по 2026 год. Здания, транспорт, персонажи и растительность собраны в Blender. Здесь сцена работает на Three.js.</p>
+ <p><a href="./gallery/" target="_blank" rel="noopener">Сравнить виды площади</a> · <a href="https://github.com/mark222222220/pripyat/releases" target="_blank" rel="noopener">Скачать игру для Blender</a> · <a href="https://github.com/mark222222220/pripyat" target="_blank" rel="noopener">GitHub</a></p>
+ <p>Планировка опирается на карту и фотографии площади. Люди, афиши, номера и движения транспорта придуманы для этой реконструкции. Положение отдельных объектов, дальний план станции, освещение и темп зарастания приближённые.</p>
+ <p>Первые три дня растянуты на шкале. Между датами время сжато. Визуальные и звуковые эффекты аварии художественные.</p>
+ <h3>Модели транспорта</h3>
+ <div class="byline">ЛАЗ-695 · <a href="https://sketchfab.com/3d-models/laz-695-ddfd0b9846c24a058874521e9d170bcb" target="_blank" rel="noopener">Alt</a><br>ВАЗ-2106 · <a href="https://sketchfab.com/3d-models/vaz-2106-a73b3cdeddd846209bf7c73d5f04d20f" target="_blank" rel="noopener">domhathair</a><br>ВАЗ-2104 · <a href="https://sketchfab.com/3d-models/vaz-2104-free-ba563a31b4754a66a5f0e7f893145922" target="_blank" rel="noopener">sMoKi</a><br>ГАЗ-24 · <a href="https://sketchfab.com/3d-models/gaz-24-volga-6e87cb4fa6aa4a85b6afd4623a0c2dfb" target="_blank" rel="noopener">assg709</a><br>УАЗ-452 · <a href="https://sketchfab.com/3d-models/uaz-452-4f45aa2e9180437b9687b3d567069ca9" target="_blank" rel="noopener">Sergey Egelsky</a></div>
+ <p>Модели получены через <a href="https://huggingface.co/datasets/allenai/objaverse" target="_blank" rel="noopener">Objaverse</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Изменены масштаб, сетки, материалы, номера и окраска.</p>
+ <p><a href="https://factory.railisland.com/model/proc-vehicle-ikarus-260/" target="_blank" rel="noopener">Ikarus 260</a> и <a href="https://factory.railisland.com/model/proc-vehicle-liaz-677/" target="_blank" rel="noopener">ЛиАЗ-677</a> · Rail Island, CC0. Доработаны салоны, кузова, колёса и остекление.</p>
+ <p>Картографические данные © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a>. Материалы и небо — Poly Haven. Одежда и базовые фигуры — MakeHuman. Шрифт — Golos Text.</p>
+ <p><a href="https://www.forgottenchernobyl.net/pripyat-then-and-now-part-1-main-square" target="_blank" rel="noopener">Архивные виды площади</a> · <a href="https://www.chnpp.gov.ua/en/42-about/accident-of-1986/429-assumptions-86429" target="_blank" rel="noopener">Хронология ЧАЭС</a></p>
+ </div>
+</template>
+<!--BINARY-->
+<script>/*CORE*/</script>
+</body></html>
